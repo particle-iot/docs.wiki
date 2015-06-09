@@ -11,7 +11,7 @@ For **core** specific content, the prefix goes `/core/........`
 - `/core/mode/....`
 - `/core/connect/#connecting-your-device-listening-mode`
 
-For **photon** specific content, the prefix goes `/core/........` 
+For **photon** specific content, the prefix goes `/photon/........` 
 
 - `/photon/tinker/....`
 - `/photon/mode/....`
@@ -19,5 +19,7 @@ For **photon** specific content, the prefix goes `/core/........`
 
 Please do not use things like:
 
-- `http://docs/particle.io/photon/mode/....`
+- `http://docs/particle.io/photon/mode/....`  <--- hard-coding link is a no-no
+- `http://docs/particle.io/core/mode/....`    <--- hard-coding link is a no-no
+- `http://docs/particle.io/connect/....`      <--- hard-coding link + none device specific is even more no-no
 - `/photon/mode` in **core** or **shared** content
